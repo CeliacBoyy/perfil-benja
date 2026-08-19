@@ -1,0 +1,79 @@
+/* CSS PARA HEADER */
+
+.header {
+    background-color: gray;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.logo img {
+    width: 100px;
+}
+
+/* CSS PARA BODY */
+
+body {
+    background-color: white
+}
+
+/* CSS PARA PRESENTACION */
+
+.presentacion {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+}
+
+.foto-perfil img {
+    width: 200px;
+    border: 1px black solid
+}
+
+/* CSS PARA SOBRE MI */
+
+.sobre-mi {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CSS PARA TECNOLOGIAS */
+
+.tecnologias{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CSS PARA INTERESES */
+
+.intereses{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CSS PARA CONTACTO */
+
+.contacto{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CSS PARA FOOTER */
+
+.footer {
+    background-color: gray;
+    color: white;
+    padding: 24px 32px;
+}
